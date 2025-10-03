@@ -1,0 +1,8 @@
+Banco de Dados (PostgreSQL)
+
+CREATE TABLE triagens (
+    id SERIAL PRIMARY KEY,
+    dados JSONB,
+    prioridade VARCHAR(20),
+    data TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
