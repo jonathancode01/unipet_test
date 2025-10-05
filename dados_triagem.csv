@@ -1,6 +1,0 @@
-| febre | apatia | vomito | dificuldade\_respirar | temperatura | freq\_cardiaca | especie | prioridade |
-| ----- | ------ | ------ | --------------------- | ----------- | -------------- | ------- | ---------- |
-| 1     | 1      | 0      | 0                     | 39.5        | 120            | cão     | média      |
-| 0     | 1      | 1      | 1                     | 40.2        | 160            | cão     | emergência |
-| 0     | 0      | 0      | 0                     | 38.0        | 95             | gato    | baixa      |
-| 1     | 0      | 1      | 0                     | 39.0        | 130            | cão     | alta       |
